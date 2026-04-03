@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+env/
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large data files - DO NOT commit raw planetary data
+*.img
+*.IMG
+*.hdr
+*.HDR
+*.lbl
+*.LBL
+*.npy
+*.fits
+*.csv
+
+# Outputs and logs
+logs/
+outputs/
+*.log
+
+# Model weights (too large for GitHub - use Git LFS if needed)
+*.pth
+*.pt
+*.h5
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
